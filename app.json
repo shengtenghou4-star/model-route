@@ -1,0 +1,8 @@
+{
+  "id": "model-route",
+  "brand": "Model Route",
+  "accent": "#6640b3",
+  "tag": "HTTP  /  MOCK",
+  "icon": "⇆",
+  "version": "0.1.0-rc.1"
+}

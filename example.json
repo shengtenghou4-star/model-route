@@ -1,0 +1,9 @@
+{
+  "model": "gpt-demo",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello"
+    }
+  ]
+}
